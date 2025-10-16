@@ -1,0 +1,6 @@
+database:
+  path: ./data/papers.db
+
+fetch:
+  query: cat:cs.AI
+  max_results: 10

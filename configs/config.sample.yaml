@@ -1,0 +1,11 @@
+# arXiv query: change categories or keywords as needed.
+  # Examples:
+  #  - cat:cs.AI  (computer science - AI)
+  #  - all:transformers OR all:large language models
+  query: "cat:cs.AI OR cat:cs.LG OR all:large language models"
+  max_results: 10
+  sort_by: "submittedDate"    # options: relevancy/lastUpdatedDate/submittedDate
+  start: 0
+
+  database:
+  path: "./data/papers.db"  
